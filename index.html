@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <style>
+      .card-container {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap; /* Allows wrapping on smaller viewports */
+  gap: 20px;
+}
+
+.card {
+  /* Distributes the available row width equally to all cards */
+  flex: 1 1 100px; 
+  background-color: #f9f9f9;
+  border: 1px solid #ddd;
+  padding: 20px;
+  border-radius: 8px;
+  box-sizing: border-box;
+}
+.card-container {
+  display: flex;
+  flex-direction: row; /* Forces items into a horizontal row */
+  flex-wrap: nowrap;   /* Strict rule: prevents cards from ever stacking */
+  gap: 20px;           /* Spaces the cards out uniformly */
+  width: 100%;         /* Spans the available area */
+  max-width: 900px;    /* Limits overall size on large monitors */
+  margin: 0 auto;      /* Centers the container on the page */
+}
+.bev-container{
+    display:flex;
+    flex-wrap: wrap;
+}
+
+.side-container{
+    display:flex;
+    flex-wrap: wrap;
+}
+
+.des-container{
+    display:flex;
+    flex-wrap: wrap;
+}
+</style>
+  </head>
+  <body style="background-color:#FAF6F3;">
+    <h1 style="text-align:center">The Cracked Teapot</h1>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">Home</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link" href="#menu">Menu</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#Feedback">Feedback</a>
+        </li>
+      </ul>
+      <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+        <button class="btn btn-outline-success" type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+</nav>
+<div id="carouselExampleCaptions" class="carousel slide">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+  </div>
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfWF0qhcCi-tJM5EnQUdozliAZpo85czwJWMZR6TYPyQ&s=10" class="d-block w-100" alt="Logo" height="800px" width="600px">
+      <div class="carousel-caption d-none d-md-block">
+        <h5 style="color:white">Our Logo</h5>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS32fSBTeeVjz9RzJ019CYqBLl_vVfdv5bXttcXvGU2Vw&s=10" class="d-block w-100" alt="Outside Our Shop">
+      <div class="carousel-caption d-none d-md-block">
+        <h5 style="color: white">Outside Our Shop</h5>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIDSvqOtAxO-IueeMDSMX4H0eXJUmMmYoAgn9xAgM0Ow&s" class="d-block w-100" alt="The Buffet" height="800px" width="600px">
+      <div class="carousel-caption d-none d-md-block">
+        <h5 style="color:white">Our Sunday Buffet</h5>
+      </div>
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+<div class="card-container">
+<div class="card" style="width: 18rem;">
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5VE44KRcEcY5Y1Y6e-OMRtgeKO6CptA4DRBxaKFZWWQ&s=10" class="card-img-top" alt="coffee">
+  <div class="card-body">
+    <h5 class="card-title">A New York Special</h5>
+    <p class="card-text">Get a taste of New York with this bitter, yet world class coffee.</p>
+    <a href="#" class="btn btn-primary">Order Now</a>
+  </div>
+</div>
+<div class="card" style="width: 18rem;">
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3_5oumx1zHaCzZA54MFiHMJcvIR_zfWlykbjGkEKG4g&s=10" class="card-img-top" alt="A Cookie">
+  <div class="card-body">
+    <h5 class="card-title">A Cookie</h5>
+    <p class="card-text">Simple, yet the best out there.</p>
+    <a href="#" class="btn btn-primary">Order Now</a>
+  </div>
+</div>
+<div class="card" style="width: 18rem;">
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1_IBhkpqoCy5ack7BswigDcPymNT6atAw2fpp1tqrFg&s=10" class="card-img-top" alt="Cake">
+  <div class="card-body">
+    <h5 class="card-title">Cake</h5>
+    <p class="card-text">Choose it yourself, we'll build it for you.</p>
+    <a href="#" class="btn btn-primary">Order Now</a>
+  </div>
+</div>
+</div>
+<hr>
+<section id="menu">
+    <h1 style="text-align: center">The Menu</h1>
+<div class="bev-container">
+
+    <div class="card" style="width: 18rem;">
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuuFyVjZVHp0Lrwa7R-uu2MbPkknswsxG2xi2dtqnFBOf4sW3sOe3WpWfEQjJ-IBU8rBGfpRNbVFQWrT9xMJJaK1MzCm6lmGhUgLbih2dClQ&s=10" class="card-img-top" alt="cappuccino" height="300px" width="300px">
+  <div class="card-body">
+    <h4 class="card-title" style="text-align:center;">Cappuccino</h4>
+  </div>
+  </div>
+
+    <div class="card" style="width: 18rem;">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQurWV76UEwXwJjSXhvCFHgwxQkWIoapJVOF_mUMUHbMw&s=10" class="card-img-top" alt="tea" height="300px" width="300px">
+  <div class="card-body">
+    <h4 class="card-title" style="text-align:center;">Tea</h4>  
+  </div>
+  </div>
+
+  <div class="card" style="width: 18rem;">
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1hqcEPTk7ikk6v-_L7aIIk2X2og_QlOkB2ruZSa-WSw&s=10" class="card-img-top" alt="frappuccino" height="300px" width="300px">
+  <div class="card-body">
+    <h4 class="card-title" style="text-align:center;">Frappuccino</h4>
+  </div> 
+  </div>
+</div>
+<div class="side-container">
+     <div class="card" style="width: 18rem;">
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvNBBE1gTroRZHhgqJAR7zVrvwAUvBOUbXixLvZSuM1A&s=10" class="card-img-top" alt="salad #1" height="300px" width="300px">
+  <div class="card-body">
+    <h4 class="card-title" style="text-align:center;">Caesar Salad</h4>
+  </div> 
+  </div>
+
+       <div class="card" style="width: 18rem;">
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjll0Lro5cBOXWKDZHeBiSlvsKmeOfSiJjZpyrUzG4lQ&s=10" class="card-img-top" alt="salad #2" height="300px" width="300px">
+  <div class="card-body">
+    <h4 class="card-title" style="text-align:center;">Greek Salad</h4>
+  </div> 
+  </div>
+
+        <div class="card" style="width: 18rem;">
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqyQK3JSB83l-lEaBZzdCSJ8WcpU_kf8PZeUm0IREY8g&s=10" class="card-img-top" alt="salad #3" height="300px" width="300px">
+  <div class="card-body">
+    <h4 class="card-title" style="text-align:center;">Chef Salad</h4>
+  </div> 
+  </div>
+</div>
+
+<div class="des-container">
+
+<div class="card" style="width: 18rem;">
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_65eLEwDZm88Q2AC2vGLioCmYZyRsf9QHfzfhFJlTGA&s" class="card-img-top" alt="sundae" height="300px" width="300px">
+  <div class="card-body">
+    <h4 class="card-title" style="text-align:center;">Ice Cream Sundae</h4>
+  </div> 
+  </div>
+
+  <div class="card" style="width: 18rem;">
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR70CeXfBeoqx5FLq21KZq23PqB7J3KvcVMwm_roAgQBg&s=10" class="card-img-top" alt="oreo" height="300px" width="300px">
+  <div class="card-body">
+    <h4 class="card-title" style="text-align:center;">Oreo Ice Cream</h4>
+  </div> 
+  </div>
+
+  <div class="card" style="width: 18rem;">
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQm42VdiHalpZCcN9y17zKypzeL0kjluqXxJekyx-uOew&s=10" class="card-img-top" alt="vanilla" height="300px" width="300px">
+  <div class="card-body">
+    <h4 class="card-title" style="text-align:center;">Plain Vanilla</h4>
+  </div> 
+  </div>
+</div>  
+</section>
+<hr>
+<section id="Feedback">
+<form>
+  <div class="mb-3">
+    <label for="exampleInputEmail1" class="form-label">Email address</label>
+    <input type="email" class="form-control w-50" id="exampleInputEmail1" aria-describedby="emailHelp">
+    <div id="emailHelp" class="form-text">We'll never share your email with anyone else.</div>
+  </div>
+  <div class="mb-3">
+    <label for="exampleInputPassword1" class="form-label">Feedback</label>
+    <input type="text" class="form-control w-50" id="exampleInputPassword1">
+        <div id="emailHelp" class="form-text">We care about your thoughts.</div>
+  </div>
+  <button type="submit" class="btn btn-primary">Submit</button>
+</form>
+</section>
+<hr>
+<p style="text-align:center">@2026 The Cracked Teapot</p>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  </body>
+</html>
